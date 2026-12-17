@@ -4,6 +4,7 @@ GitHub Trendingの週間レポートを記録するリポジトリ。
 
 ## レポート一覧
 
+- [週間レポート（2026年12月17日時点）](GitHubTrendsReport_20261217.md)
 - [週間レポート（2026年12月10日時点）](GitHubTrendsReport_20261210.md)
 
 - [週間レポート（2026年12月3日時点）](GitHubTrendsReport_20261203.md)
