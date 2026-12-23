@@ -22,7 +22,7 @@ DecepticonとHexStrike AIはセキュリティ診断を、Reverse API Engineer�
 - **主な特徴**：台本、動き、音楽との同期、書き出し確認までの手順と、8種類の合成効果を収録する。映像と一緒に、修正できるコードも残る。MIT。[README](https://github.com/Leonxlnx/cinetic#readme)
 - **想定用途・対象者**：製品告知や機能紹介の短い映像を、コードで直しながら作りたい開発者・広報担当者。
 - **その他特筆事項**：同梱ツールはPython 3.10以上とFFmpegを使う。v2までのRemotion向け部品も引き続き使える。総スター11,569（今週+8,028）。
-- **トレンド入りの理由**：12月16日のv3.0.0で、企画から書き出しまでを扱うCinetic Studioを追加した。今週の公開と時期が重なり、有力な注目材料と考えられるが、直接の因果は未確認。[公式変更履歴](https://github.com/Leonxlnx/cinetic/blob/main/CHANGELOG.md)
+- **トレンド入りの理由**：12月16日のv3.0.0で、企画から書き出しまでを扱うCinetic Studioを追加した。公開後に複数の技術メディアが取り上げ、18日の記事で3,256だったスターは24日に11,569へ増えた。新版の公開と紹介記事の広がりが主な要因とみられる。[公式変更履歴](https://github.com/Leonxlnx/cinetic/blob/main/CHANGELOG.md)、[紹介記事](https://explainx.ai/blog/cinetic-motion-design-skill-v3-coding-agents-launch-films-github-trending-guide-december-2026)
 
 ### 2. openai/plugins
 
@@ -31,7 +31,7 @@ DecepticonとHexStrike AIはセキュリティ診断を、Reverse API Engineer�
 - **主な特徴**：必須のマニフェストに、スキル、MCP、接続アプリ、エージェント、フックなどを組み合わせる例を収録する。Figma、Notion、iOS・Webアプリ開発などを扱う。[README](https://github.com/openai/plugins#readme)
 - **想定用途・対象者**：社内の定型作業をプラグインにまとめたい担当者、Codex向け連携を作る開発者。
 - **その他特筆事項**：前週から継続掲載。APIキー利用者向けの一覧は別に用意される。共通READMEに一括のライセンス表記はなく、再利用前に収録物ごとの確認が必要。総スター12,929（今週+3,920）。
-- **トレンド入りの理由**：12月14日以降、セキュリティ用プラグインDaybreakをAPIキー利用者向けの一覧へ追加し、23日まで更新を重ねた。セキュリティ用途の拡充は注目材料と考えられるが、スター増加の直接要因は未確認。[公式コミット履歴](https://github.com/openai/plugins/commits/main)
+- **トレンド入りの理由**：OpenAIが脆弱性の発見と修正案の作成を支援するDaybreakプラグインを発表し、12月中旬にセキュリティ系メディアが報じた。このリポジトリでも14日以降、関連スキルの追加と更新が続く。別の解説記事は、プラグインの作り方を知る公式の手本になる点を注目理由に挙げている。[報道](https://cybersecuritynews.com/openai-unveils-daybreak-plugin/)、[解説記事](https://andrew.ooo/posts/openai-codex-plugins-review-official-marketplace-plugin-eval/)
 
 ### 3. shanraisshan/claude-code-best-practice
 
@@ -40,7 +40,7 @@ DecepticonとHexStrike AIはセキュリティ診断を、Reverse API Engineer�
 - **主な特徴**：サブエージェント、スキル、フック、MCPなどの説明と実装例、84件のコツ、他モデルとの併用手順を収録する。MIT。[README](https://github.com/shanraisshan/claude-code-best-practice#readme)
 - **想定用途・対象者**：Claude Codeの機能を見渡したい利用者、チームの使い方をそろえたい担当者。
 - **その他特筆事項**：個人が運営する資料のため、設定や仕様は公式文書と照合したい。ベータ機能の項目も多い。総スター75,434（今週+5,211）。
-- **トレンド入りの理由**：12月23日にv2.1.357へ合わせた点検・更新が行われた。頻繁に変わる機能を追える点は注目背景と考えられるが、今週の直接要因は未確認。[公式コミット履歴](https://github.com/shanraisshan/claude-code-best-practice/commits/main)
+- **トレンド入りの理由**：新版の公開ではなく、定番資料の再浮上とみられる。12月16日に899、18日に1,179のスターが1日で増えたと報じられ、トレンド掲載が続いた。機能の変化が速いClaude Codeを一覧できる点が支持の背景と考えられる。再浮上のきっかけは特定できなかった。[紹介記事](https://explainx.ai/blog/claude-code-best-practice-github-71k-stars-trending-skills-subagents-workflows-guide-december-2026)、[報道](https://blockchain.news/news/shanraisshan-claude-code-best-practice-github-trending)
 
 ### 4. deepseek-ai/3FS
 
@@ -58,7 +58,7 @@ DecepticonとHexStrike AIはセキュリティ診断を、Reverse API Engineer�
 - **主な特徴**：メモと文字起こしは手元のSQLiteに保存する。端末内での文字起こし、自分のAPIキー、Ollamaなどのローカルモデルを選べる。本体はMIT。[README](https://github.com/fastrepl/anarlog#readme)
 - **想定用途・対象者**：会議内容の送信先を自分で選びたい利用者、Granolaの代替を探す人。
 - **その他特筆事項**：WindowsとLinux版はベータ。有料版のクラウドは米国で動き、同期は既定で有効。enterpriseフォルダは商用ライセンス。録音時は参加者の同意と社内規程の確認が必要。総スター13,808（今週+2,823）。
-- **トレンド入りの理由**：2.0で画面をRustとGPUIで作り直し、12月18日の2.0.20では録音し忘れへの対処や自動要約の停止設定を加えた。継続的な改善は注目材料と考えられるが、直接の因果は未確認。[公式README](https://github.com/fastrepl/anarlog#readme)、[更新の紹介記事](https://www.aigcage.com/en/radar/aigc-open-source-weekly-2026-12-16-22)
+- **トレンド入りの理由**：2.0で画面をRustとGPUIに作り直し、作者はmacOSでの起動が約4.4秒から0.25秒、使用メモリが985MiBから52MiBに減ったと公表した。12月18日の2.0.20では録音し忘れへの対処も加えた。大幅な軽量化と、会議にボットを入れない方式が注目理由とみられる。数値は作者の測定。[公式ブログ](https://anarlog.so/blog/rebuilding-anarlog-in-gpui/)、[更新の紹介記事](https://www.aigcage.com/en/radar/aigc-open-source-weekly-2026-12-16-22)
 
 ### 6. google-gemini/gemini-skills
 
@@ -76,7 +76,7 @@ DecepticonとHexStrike AIはセキュリティ診断を、Reverse API Engineer�
 - **主な特徴**：工程別の16エージェント、知識グラフ、Kali Linuxの隔離環境を備える。導入できるのは端末操作のCLIとDocker構成。Apache-2.0。[README](https://github.com/BitterSecurity/Decepticon#readme)
 - **想定用途・対象者**：所有者の書面による許可を得た環境で、検証手順やエージェントの挙動を評価するセキュリティ担当者。
 - **その他特筆事項**：前週から継続掲載。Rust版は試験公開、デスクトップ版は未公開で待機登録のみ。無許可の対象への使用は禁止されている。総スター23,175（今週+7,614）。
-- **トレンド入りの理由**：12月23日にデスクトップ版の先行利用の待機登録を案内し、Rustへの移植も進めている。開発の動きは関心の背景と考えられるが、安定版のタグは10月28日のv2.2.2が最新で、今週の直接要因は未確認。[公式README](https://github.com/BitterSecurity/Decepticon#readme)
+- **トレンド入りの理由**：新版の公開ではなく、12月上旬からの話題が続いている。10日に日別トレンド2位、15日には1日で1,689のスターを集めたと報じられた。攻撃手順をAIに任せる新しさと、公開ベンチマークで98%という作者側の成績が紹介記事で繰り返し取り上げられている。[報道](https://blockchain.news/news/bittersecurity-decepticon-github-trending)、[紹介記事](https://alphasignal.ai/news/bittersecurity-s-decepticon-hits-98-on-web-hacking-benchmark-with-16-ai-agents)
 
 ### 8. Ray-lea/Argus
 
@@ -85,7 +85,7 @@ DecepticonとHexStrike AIはセキュリティ診断を、Reverse API Engineer�
 - **主な特徴**：過去30日の負荷の振り返り、ファイルを使用中のプロセスの特定、ポート確認、SSDの状態表示を備える。AIからはMCPで読み取り専用の照会ができる（既定は無効）。AGPL-3.0-or-later。[README](https://github.com/Ray-lea/Argus#readme)
 - **想定用途・対象者**：PCの重さやファイルのロック、通信元を調べたいWindows利用者、開発者、サポート担当者。
 - **その他特筆事項**：Windows 10 22H2以降に対応。READMEは中国語が中心で、画面は14言語に対応する。CPU温度の表示にはカーネル用ドライバーが必要。社用PCでは導入可否の確認が必要。総スター34,580（今週+11,708）。
-- **トレンド入りの理由**：12月17日にv0.9.0、21日にv0.9.2が続いた。標準機能で足りない履歴や原因調査を一つにまとめた点は注目材料と考えられるが、直接の因果は未確認。[公式リリース](https://github.com/Ray-lea/Argus/releases)
+- **トレンド入りの理由**：12月17日にv0.9.0、21日にv0.9.2が続いた。17日の台湾の解説記事は、標準のタスクマネージャーが高負荷時に重くなる不満と、ローカルAIや開発ツールの負荷を軽快に監視したい需要を人気の背景に挙げている。[公式リリース](https://github.com/Ray-lea/Argus/releases)、[解説記事](https://www.aiposthub.com/raylea-argus-rust-gpui-windows-task-manager-20261217/)
 
 ### 9. kalil0321/reverse-api-engineer
 
@@ -94,7 +94,7 @@ DecepticonとHexStrike AIはセキュリティ診断を、Reverse API Engineer�
 - **主な特徴**：ブラウザーは手動でもエージェントでも操作できる。Python、TypeScript、Go、Javaなど10言語の出力に対応する。MIT。[README](https://github.com/kalil0321/reverse-api-engineer#readme)
 - **想定用途・対象者**：公式APIがない自社システムや、許可を得たサイトとの連携を作る開発者。
 - **その他特筆事項**：既定の構成は普段のChromeを使い、ログイン状態も引き継ぐ。通信記録には認証情報が含まれ得る。対象サイトの利用規約と許可の確認が必要。総スター8,544（今週+1,718）。
-- **トレンド入りの理由**：12月23日のv0.19.0で、サイト別のCLIとMCPサーバーの生成、ローカルモデルだけで処理する隔離実行、認証情報の漏れ検出を加えた。AIの道具として再利用できる出力は注目材料と考えられるが、直接の因果は未確認。[公式変更履歴](https://github.com/kalil0321/reverse-api-engineer/blob/main/CHANGELOG.md)
+- **トレンド入りの理由**：12月23日のv0.19.0で、サイト別のCLIとMCPサーバーの生成、ローカルモデルだけで処理する隔離実行を加えた。AI系ニュースレターにも取り上げられ、12月7日に約5,300だったスターは24日に8,544へ増えた。紹介の広がりと活発な更新が重なったとみられる。[公式変更履歴](https://github.com/kalil0321/reverse-api-engineer/blob/main/CHANGELOG.md)、[紹介記事](https://alphasignal.ai/repo/reverse-api-engineer-turns-browser-traffic-into-ready-made-api-clients)
 
 ### 10. commaai/openpilot
 
@@ -130,7 +130,7 @@ DecepticonとHexStrike AIはセキュリティ診断を、Reverse API Engineer�
 - **主な特徴**：ネットワーク、Web、クラウド、バイナリ解析などのツールをまとめ、ツール選択と進行管理を支援する。MIT。[README](https://github.com/0x4m4/hexstrike-ai#readme)
 - **想定用途・対象者**：書面による許可を得た診断や、自分で用意した演習環境で使うセキュリティ担当者。
 - **その他特筆事項**：READMEは隔離環境や専用の仮想マシンでの実行を求めている。強力なツールをAIが実行するため、対象範囲の制限、人の承認、記録が必要。総スター16,558（今週+1,867）。
-- **トレンド入りの理由**：READMEはv7.0を近日公開と予告している。ただし最終更新は8月3日で、今週に対応する更新や公式発表は確認できなかった。AIによる診断への関心が背景として考えられる。[公式README](https://github.com/0x4m4/hexstrike-ai#readme)
+- **トレンド入りの理由**：新版の公開はなく、最終更新は8月3日。悪用と防御の両面で話題が続いている。11月にGoogleの脅威分析部門が攻撃者による試用を報告したと伝えられ、12月19日には防御側に向けた解説記事が出た。ツールの改善よりも、AIによる攻撃への警戒が関心の背景とみられる。[解説記事](https://explainx.ai/blog/hexstrike-ai-mcp-pentest-framework-cisa-named-15000-stars-defender-guide-december-2026)、[悪用状況の記事](https://www.orcarouter.ai/blog/hexstrike-ai-mcp-attack-surface)
 
 ### 14. mattpocock/skills
 
